@@ -47,7 +47,7 @@ body {
   letter-spacing: 0.2px;
 }
 
-/* Lista vertical de meses */
+/* Lista vertical de ensayos */
 #month-filter {
   display: flex;
   flex-direction: column;
@@ -55,7 +55,7 @@ body {
   width: 100%;
 }
 
-/* Selección de meses (botones con apariencia de lista) */
+/* Selección de ensayos (botones con apariencia de lista) */
 #month-filter button {
   background: none;
   border: none;
@@ -70,7 +70,7 @@ body {
   margin-bottom: 0.1rem;
 }
 
-/* Cambio de color según la selección de un mes */
+/* Cambio de color según la selección de un ensayo */
 #month-filter button.active,
 #month-filter button:hover {
   color: #888;

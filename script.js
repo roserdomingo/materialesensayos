@@ -10,28 +10,28 @@ let currentMonth = null;
 let currentIndex = 0;
 let currentMediaList = [];
 
-//Para renderizar según la selección del mes
+//Para renderizar según la selección del ensayo
 function renderMonthFilter() {
   const months = Object.keys(mediaData) //mediaData viene de la información contenida en media.js
     .sort((a, b) => {
       const numA = parseInt(a.split(".")[0]);
       const numB = parseInt(b.split(".")[0]);
-      return numA - numB;  // Orden numérico 1, 2, 3, ..., 30
+      return numA - numB;  //Orden numérico 1, 2, 3...
     });
   const nav = document.getElementById('month-filter');
   nav.innerHTML = '';
 
-  const allBtn = document.createElement('button');
-  allBtn.textContent = '0. Todas las imágenes-luz'; //Botón que muestra todas las imágenes-luz agrupadas de todos los meses
-  allBtn.className = (!currentMonth) ? 'active' : '';
-  allBtn.onclick = () => {
-    currentMonth = null;
-    renderGallery();
-    renderMonthFilter();
-  };
-  nav.appendChild(allBtn);
+  /* const allBtn = document.createElement('button');
+   allBtn.textContent = '0. Todas las imágenes'; //Botón que muestra todas las imágenes agrupadas de todos los ensayos
+   allBtn.className = (!currentMonth) ? 'active' : '';
+   allBtn.onclick = () => {
+     currentMonth = null;
+     renderGallery();
+     renderMonthFilter();
+   };
+   nav.appendChild(allBtn); */
 
-  months.forEach(month => { //Botón por mes que actualiza la selección del mes escogido y el renderizado de la galería
+  months.forEach(month => { //Botón por ensayo que actualiza la selección del ensayo escogido y el renderizado de la galería
     const btn = document.createElement('button');
     btn.textContent = month;
     btn.className = (month === currentMonth) ? 'active' : '';
@@ -49,12 +49,20 @@ function renderGallery() {
   gallery.innerHTML = '';
   let items = [];
 
-  //Selecciona los archivos que muestra según la opción (mes) seleccionada
+  /* Selecciona los archivos que muestra según la opción seleccionada
   if (currentMonth) {
     items = mediaData[currentMonth] || [];
   } else {
     items = Object.values(mediaData).flat();
+  } */
+
+  //Selecciona los archivos que muestra según la opción seleccionada
+  if (currentMonth && mediaData[currentMonth]) {
+    items = mediaData[currentMonth];
+  } else {
+    items = [];
   }
+
 
   currentMediaList = items;
 
@@ -66,21 +74,23 @@ function renderGallery() {
     //Prefetch en escritorio (hover)
     div.addEventListener('mouseenter', () => {
       if (item.type !== 'image') return;
-      if (prefetchedImages.has(item.file)) return;
+
+      if (prefetchedImages.has(item.src)) return;
 
       const img = new Image();
-      img.src = item.file;
-      prefetchedImages.add(item.file);
+      img.src = item.src;
+      prefetchedImages.add(item.src)
+
     });
 
     //Prefetch en móvil (primer toque)
     div.addEventListener('touchstart', () => {
       if (item.type !== 'image') return;
-      if (prefetchedImages.has(item.file)) return;
+      if (prefetchedImages.has(item.src)) return;
 
       const img = new Image();
       img.src = item.file;
-      prefetchedImages.add(item.file);
+      prefetchedImages.add(item.src);
     }, { passive: true });
 
     //Click normal (no cambia)
@@ -90,20 +100,18 @@ function renderGallery() {
 
     let mediaElement;
 
-    if (item.type === 'image') { //Características de las imágenes
+
+    if (item.type === 'image') {
       mediaElement = document.createElement('img');
 
-      const thumbPath = item.file.replace(/^media\//, 'media/thumbs/');
-
-      mediaElement.src = thumbPath; //Usar miniatura
-      mediaElement.onerror = () => {
-        mediaElement.src = item.file; //Fallback por si falta alguna
-      };
+      //Si no hay thumbs, usar directamente la imagen
+      mediaElement.src = item.src;
 
       mediaElement.alt = item.title || '';
       mediaElement.className = 'media-thumb';
       mediaElement.loading = "lazy";
     }
+
     else if (item.iframe) { //Características de los vídeos de YouTube (iframe)
 
       // Si hay miniatura, mostrar imagen
@@ -130,7 +138,7 @@ function renderGallery() {
 
     } else if (item.type === 'video') {
       mediaElement = document.createElement('video');
-      mediaElement.src = item.file;
+      mediaElement.src = item.src;
       mediaElement.className = 'media-thumb';
       mediaElement.muted = true;
       mediaElement.playsInline = true;
@@ -142,7 +150,7 @@ function renderGallery() {
 
     const description = document.createElement('div'); //Descripción debajo de cada miniatura
     description.className = 'media-description';
-    description.textContent = item.description || '';
+    description.innerHTML = item.description || '';
     div.appendChild(description);
 
     gallery.appendChild(div);
@@ -164,7 +172,7 @@ function openLightbox(idx) { //Abrir el lightbox (visor a pantalla completa)
   //Renderizado según el tipo de elemento (imagen o vídeo)
   if (item.type === 'image') {
     const img = document.createElement('img');
-    img.src = item.file;
+    img.src = item.src;
     img.alt = item.title || '';
     content.appendChild(img);
   }
@@ -191,7 +199,7 @@ function openLightbox(idx) { //Abrir el lightbox (visor a pantalla completa)
   //Descripción debajo de cada elemento dentro del lightbox (visor a pantalla completa)
   const desc = document.createElement('div');
   desc.className = 'media-description';
-  desc.textContent = item.description || '';
+  desc.innerHTML = item.description || '';
   desc.style.marginTop = "1rem";
   desc.style.textAlign = "center";
   desc.style.fontSize = "0.9rem";
@@ -249,9 +257,17 @@ document.addEventListener('keydown', function (e) {
 renderMonthFilter();
 
 
-//Forzar selección "Todos" cada vez que se carga la web
-currentMonth = null;
-renderGallery();       //Mostrar todo
+//Forzar selección del primer ensayo cada vez que se carga la web
+const months = Object.keys(mediaData).sort((a, b) => {
+  const numA = parseInt(a.split(".")[0]);
+  const numB = parseInt(b.split(".")[0]);
+  return numA - numB;
+});
+
+currentMonth = months[0]; //Primer bloque
+renderGallery();
+renderMonthFilter();
+
 
 //Subir arriba al inicio una vez la página está completamente cargada
 window.addEventListener('load', () => {
@@ -286,7 +302,7 @@ if (mobileMonthToggle && monthFilter) {
   });
 }
 
-//Cerrar menú hamburguesa siempre que se pulse un mes
+//Cerrar menú hamburguesa siempre que se pulse un ensayo
 monthFilter.addEventListener('click', (e) => {
   if (e.target.tagName === 'BUTTON') {
     closeMobileMenu();
