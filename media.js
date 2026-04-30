@@ -1817,6 +1817,110 @@ const mediaData = {
       "src": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto300.webp",
       "thumb": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto300.webp",
       "description": "<em></em>"
-    }
+    },
+
+    //FALTA POR ORDENARLOS BIEN, ERAN LOS TIFS
+    {
+      "type": "image",
+      "src": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto301.webp",
+      "thumb": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto301.webp",
+      "description": "<em></em>"
+    },
+    {
+      "type": "image",
+      "src": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto302.webp",
+      "thumb": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto302.webp",
+      "description": "<em></em>"
+    },
+    {
+      "type": "image",
+      "src": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto303.webp",
+      "thumb": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto303.webp",
+      "description": "<em></em>"
+    },
+    {
+      "type": "image",
+      "src": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto304.webp",
+      "thumb": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto304.webp",
+      "description": "<em></em>"
+    },
+    {
+      "type": "image",
+      "src": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto305.webp",
+      "thumb": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto305.webp",
+      "description": "<em></em>"
+    },
+    {
+      "type": "image",
+      "src": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto306.webp",
+      "thumb": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto306.webp",
+      "description": "<em></em>"
+    },
+    {
+      "type": "image",
+      "src": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto307.webp",
+      "thumb": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto307.webp",
+      "description": "<em></em>"
+    },
+    {
+      "type": "image",
+      "src": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto308.webp",
+      "thumb": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto308.webp",
+      "description": "<em></em>"
+    },
+    {
+      "type": "image",
+      "src": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto309.webp",
+      "thumb": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto309.webp",
+      "description": "<em></em>"
+    },
+    {
+      "type": "image",
+      "src": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto310.webp",
+      "thumb": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto310.webp",
+      "description": "<em></em>"
+    },
+    {
+      "type": "image",
+      "src": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto311.webp",
+      "thumb": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto311.webp",
+      "description": "<em></em>"
+    },
+    {
+      "type": "image",
+      "src": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto312.webp",
+      "thumb": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto312.webp",
+      "description": "<em></em>"
+    },
+    {
+      "type": "image",
+      "src": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto313.webp",
+      "thumb": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto313.webp",
+      "description": "<em></em>"
+    },
+    {
+      "type": "image",
+      "src": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto314.webp",
+      "thumb": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto314.webp",
+      "description": "<em></em>"
+    },
+    {
+      "type": "image",
+      "src": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto315.webp",
+      "thumb": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto315.webp",
+      "description": "<em></em>"
+    },
+    {
+      "type": "image",
+      "src": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto316.webp",
+      "thumb": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto316.webp",
+      "description": "<em></em>"
+    },
+    {
+      "type": "image",
+      "src": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto317.webp",
+      "thumb": "media/7. Bloque 2 - Ensayo 4 - Escáner y cianotipias/foto317.webp",
+      "description": "<em></em>"
+    },
   ],
 }
