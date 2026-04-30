@@ -451,7 +451,7 @@ const mediaData = {
       "type": "image",
       "src": "media/2. Bloque 1 - Ensayo 2 - Pantalla LCD/foto75.webp",
       "thumb": "media/2. Bloque 1 - Ensayo 2 - Pantalla LCD/foto75.webp",
-      "description": "<em>Fotografía de los prints en la instalación Sistema Nervioso Extendido #1 (Vista), en las Atarazanas del Grao (Valencia) </em>(Fuente: Darío Ochoa, 2023). "
+      "description": "<em>Fotografía de los prints en la instalación Sistema Nervioso Extendido #1 (Vista), en las Atarazanas del Grao (Valencia) </em>(Documentación gráfica: Darío Ochoa, 2023). "
     },
     {
       "type": "image",
@@ -643,7 +643,7 @@ const mediaData = {
       "type": "image",
       "src": "media/2. Bloque 1 - Ensayo 2 - Pantalla LCD/foto107.webp",
       "thumb": "media/2. Bloque 1 - Ensayo 2 - Pantalla LCD/foto107.webp",
-      "description": "<em>Proceso de captación en vídeo de los reflejos del sol sobre el agua a través de la lámina prisma </em>(Fuente: Pilar Muñoz, 2023)."
+      "description": "<em>Proceso de captación en vídeo de los reflejos del sol sobre el agua a través de la lámina prisma </em>(Documentación gráfica: Pilar Muñoz, 2023)."
     },
     {
       "type": "image",
@@ -691,13 +691,13 @@ const mediaData = {
       "type": "image",
       "src": "media/2. Bloque 1 - Ensayo 2 - Pantalla LCD/foto115.webp",
       "thumb": "media/2. Bloque 1 - Ensayo 2 - Pantalla LCD/foto115.webp",
-      "description": "<em>Instalación “Interferencia” en el Espacio N-1 de la UPV </em>(Fuente: Pilar Muñoz, 2023)."
+      "description": "<em>Instalación “Interferencia” en el Espacio N-1 de la UPV </em>(Documentación gráfica: Pilar Muñoz, 2023)."
     },
     {
       "type": "image",
       "src": "media/2. Bloque 1 - Ensayo 2 - Pantalla LCD/foto116.webp",
       "thumb": "media/2. Bloque 1 - Ensayo 2 - Pantalla LCD/foto116.webp",
-      "description": "<em>Superposición y desplazamiento de la parte posterior a través de la lámina prisma y reflejos de luces artificiales frontales sobre la lámina, en la instalación “Interferencia” en el Espacio N-1 de la UPV </em>(Fuente: Pilar Muñoz, 2023)."
+      "description": "<em>Superposición y desplazamiento de la parte posterior a través de la lámina prisma y reflejos de luces artificiales frontales sobre la lámina, en la instalación “Interferencia” en el Espacio N-1 de la UPV </em>(Documentación gráfica: Pilar Muñoz, 2023)."
     },
     {
       "type": "image",
@@ -709,7 +709,7 @@ const mediaData = {
       "type": "image",
       "src": "media/2. Bloque 1 - Ensayo 2 - Pantalla LCD/foto118.webp",
       "thumb": "media/2. Bloque 1 - Ensayo 2 - Pantalla LCD/foto118.webp",
-      "description": "<em>Duplicación y desplazamiento de la parte posterior a través de la lámina prisma y reflejos de luces artificiales frontales sobre la lámina, en la instalación “Interferencia” en el Espacio N-1 de la UPV </em>(Fuente: Pilar Muñoz, 2023)."
+      "description": "<em>Duplicación y desplazamiento de la parte posterior a través de la lámina prisma y reflejos de luces artificiales frontales sobre la lámina, en la instalación “Interferencia” en el Espacio N-1 de la UPV </em>(Documentación gráfica: Pilar Muñoz, 2023)."
     },
     {
       "type": "image",
@@ -1078,31 +1078,31 @@ const mediaData = {
       "type": "image",
       "src": "media/3. Bloque 1 - Ensayo 3 - Exposición LaboLuz ex machina/foto179.webp",
       "thumb": "media/3. Bloque 1 - Ensayo 3 - Exposición LaboLuz ex machina/foto179.webp",
-      "description": "<em>Taller “Manipulando la luz” </em>(Fuente: Silvia Binda, 2024)."
+      "description": "<em>Taller “Manipulando la luz” </em>(Documentación gráfica: Silvia Binda, 2024)."
     },
     {
       "type": "image",
       "src": "media/3. Bloque 1 - Ensayo 3 - Exposición LaboLuz ex machina/foto180.webp",
       "thumb": "media/3. Bloque 1 - Ensayo 3 - Exposición LaboLuz ex machina/foto180.webp",
-      "description": "<em>Taller “Manipulando la luz” </em>(Fuente: Pilar Muñoz, 2024)."
+      "description": "<em>Taller “Manipulando la luz” </em>(Documentación gráfica: Pilar Muñoz, 2024)."
     },
     {
       "type": "image",
       "src": "media/3. Bloque 1 - Ensayo 3 - Exposición LaboLuz ex machina/foto181.webp",
       "thumb": "media/3. Bloque 1 - Ensayo 3 - Exposición LaboLuz ex machina/foto181.webp",
-      "description": "<em>Taller “Manipulando la luz” </em>(Fuente: Silvia Binda, 2024)."
+      "description": "<em>Taller “Manipulando la luz” </em>(Documentación gráfica: Silvia Binda, 2024)."
     },
     {
       "type": "image",
       "src": "media/3. Bloque 1 - Ensayo 3 - Exposición LaboLuz ex machina/foto182.webp",
       "thumb": "media/3. Bloque 1 - Ensayo 3 - Exposición LaboLuz ex machina/foto182.webp",
-      "description": "<em>Taller “Manipulando la luz” </em>(Fuente: Silvia Binda, 2024)."
+      "description": "<em>Taller “Manipulando la luz” </em>(Documentación gráfica: Silvia Binda, 2024)."
     },
     {
       "type": "image",
       "src": "media/3. Bloque 1 - Ensayo 3 - Exposición LaboLuz ex machina/foto183.webp",
       "thumb": "media/3. Bloque 1 - Ensayo 3 - Exposición LaboLuz ex machina/foto183.webp",
-      "description": "<em>Taller “Manipulando la luz” </em>(Fuente: María Calvo, 2024)."
+      "description": "<em>Taller “Manipulando la luz” </em>(Documentación gráfica: María Calvo, 2024)."
     },
   ],
 
